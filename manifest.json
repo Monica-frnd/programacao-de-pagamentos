@@ -19,7 +19,7 @@
       "src": "./favicon%5B1%5D.png",
       "sizes": "2048x2048",
       "type": "image/png",
-      "purpose": "maskable"
+      "purpose": "any"
     }
   ]
 }
