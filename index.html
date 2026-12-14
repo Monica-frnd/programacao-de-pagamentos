@@ -4,9 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <link rel="icon" type="image/png" sizes="32x32"
+  <link rel="icon" type="image/png" sizes="512x512"
         href="./favicon%5B1%5D.png">
-  <link rel="apple-touch-icon" sizes="180x180"
+  <link rel="apple-touch-icon" sizes="192x192"
         href="./apple-touch-icon%5B1%5D.png">
   <link rel="manifest" href="./manifest.json">
   <meta name="theme-color" content="#071b12">
@@ -14,44 +14,32 @@
   <title>Programação de pagamentos</title>
 
   <style>
+    * {
+      box-sizing: border-box;
+    }
+
     html, body {
       width: 100%;
       height: 100%;
       margin: 0;
+      overflow: hidden;
       background: #071b12;
-      color: #f1f5f2;
-      font-family: Arial, sans-serif;
     }
 
-    main {
-      min-height: 100%;
-      display: grid;
-      place-items: center;
-      padding: 24px;
-      text-align: center;
-    }
-
-    a {
-      color: #a8d5b5;
+    iframe {
+      display: block;
+      width: 100%;
+      height: 100%;
+      border: 0;
     }
   </style>
 </head>
 
 <body>
-  <main>
-    <p>
-      Abrindo Programação de pagamentos…<br>
-      Se não abrir automaticamente,
-      <a href="https://script.google.com/macros/s/AKfycbwYKN0527ZUzWdKeJGKAE2TqWsUa6mBGGg0lYDAeJyLl0JlQvgpOxDAJIRlq_FGNVL7/exec">
-        toque aqui
-      </a>.
-    </p>
-  </main>
-
-  <script>
-    window.location.replace(
-      "https://script.google.com/macros/s/AKfycbwYKN0527ZUzWdKeJGKAE2TqWsUa6mBGGg0lYDAeJyLl0JlQvgpOxDAJIRlq_FGNVL7/exec"
-    );
-  </script>
+  <iframe
+    src="https://script.google.com/macros/s/AKfycbwYKN0527ZUzWdKeJGKAE2TqWsUa6mBGGg0lYDAeJyLl0JlQvgpOxDAJIRlq_FGNVL7/exec"
+    allow="clipboard-read; clipboard-write"
+    title="Programação de pagamentos"
+  ></iframe>
 </body>
 </html>
