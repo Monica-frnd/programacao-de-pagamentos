@@ -1,4 +1,3 @@
-
 {
   "name": "Programação de Pagamentos",
   "short_name": "Pagamentos",
@@ -12,15 +11,15 @@
   "icons": [
     {
       "src": "./apple-touch-icon%5B1%5D.png",
-      "sizes": "180x180",
+      "sizes": "2048x2048",
       "type": "image/png",
       "purpose": "any"
     },
     {
       "src": "./favicon%5B1%5D.png",
-      "sizes": "32x32",
+      "sizes": "2048x2048",
       "type": "image/png",
-      "purpose": "any"
+      "purpose": "maskable"
     }
   ]
 }
