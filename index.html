@@ -12,7 +12,6 @@
         href="./apple-touch-icon%5B1%5D.png">
 
   <link rel="manifest" href="./manifest.json">
-
   <meta name="theme-color" content="#071b12">
 
   <title>Programação de pagamentos</title>
@@ -26,41 +25,24 @@
       width: 100%;
       height: 100%;
       margin: 0;
+      overflow: hidden;
       background: #071b12;
-      color: #f1f5f2;
-      font-family: Arial, sans-serif;
     }
 
-    main {
-      min-height: 100%;
-      display: grid;
-      place-items: center;
-      padding: 24px;
-      text-align: center;
-    }
-
-    a {
-      color: #a8d5b5;
+    iframe {
+      display: block;
+      width: 100%;
+      height: 100%;
+      border: 0;
     }
   </style>
 </head>
 
 <body>
-  <main>
-    <p>
-      Abrindo Programação de pagamentos…
-      <br>
-      Se não abrir automaticamente,
-      <a href="https://script.google.com/macros/s/AKfycbx2IAOoY_b6p4sEsYIcqy-KA6gIPFnYa2ECaF_Z5yRzgaKyGODdU8zvPwtvP7ZdbEHVGg/exec">
-        toque aqui
-      </a>.
-    </p>
-  </main>
-
-  <script>
-    window.location.replace(
-      "https://script.google.com/macros/s/AKfycbx2IAOoY_b6p4sEsYIcqy-KA6gIPFnYa2ECaF_Z5yRzgaKyGODdU8zvPwtvP7ZdbEHVGg/exec"
-    );
-  </script>
+  <iframe
+    src="https://script.google.com/macros/s/AKfycbx2IAOoY_b6p4sEsYIcqy-KA6gIPFnYa2ECaF_Z5yRzgaKyGODdU8zvPwtvP7ZdbEHVGg/exec"
+    allow="clipboard-read; clipboard-write"
+    title="Programação de pagamentos"
+  ></iframe>
 </body>
 </html>
